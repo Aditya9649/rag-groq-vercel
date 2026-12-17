@@ -1,0 +1,15 @@
+[theme]
+# The primary accent color for buttons, sliders, and highlights (Sleek Red)
+primaryColor = "#FF3366"
+
+# The background color for the main interactive dashboard zone (Deep Midnight Blue)
+backgroundColor = "#0A0F24"
+
+# The background color for your sidebar console on the left (Dark Navy Blue)
+secondaryBackgroundColor = "#111836"
+
+# The main font text color for ultra-high contrast and readability (Crisp White)
+textColor = "#FFFFFF"
+
+# The clean sans-serif typography set
+font = "sans-serif"

@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html>
+<body style="margin:0;background:#000000;min-height:100vh;">
+</body>
+</html>

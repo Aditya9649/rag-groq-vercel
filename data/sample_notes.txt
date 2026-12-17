@@ -1,0 +1,5 @@
+Computer Organization and Architecture deals with operational units.
+
+
+
+Discrete Mathematics includes the study of distinct, separated values.
